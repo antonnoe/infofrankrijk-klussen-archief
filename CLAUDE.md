@@ -15,10 +15,10 @@ Niet in de repo vastgelegd
 - LICENSE
 
 ## Techniek
-Eén statische HTML-pagina zonder build. Tailwind via cdn.tailwindcss.com, Font Awesome via cdnjs, Google Fonts, JavaScript inline.
+Eén statische HTML-pagina zonder build. Tailwind via cdn.tailwindcss.com, Font Awesome via cdnjs, lettertype Inter zelf gehost (fonts/), JavaScript inline.
 
 ## Externe diensten en namen van omgevingsvariabelen
-Geen omgevingsvariabelen. Externe diensten: YouTube (embeds), Google NotebookLM (link), Tailwind CDN, cdnjs, Google Fonts.
+Geen omgevingsvariabelen. Externe diensten: YouTube (embeds), Google NotebookLM (link), Tailwind CDN, cdnjs.
 
 ## Hoe het live gaat
 Niet in de repo vastgelegd (geen CNAME, workflow of vercel.json).
